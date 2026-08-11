@@ -1,0 +1,17 @@
+.app-shell { min-height: 100vh; display: grid; place-items: start center; background: linear-gradient(135deg, #d9c4fb 0%, #a9d2ee 100%); color: #101010; }
+.advice-app { width: min(100%, 430px); box-sizing: border-box; padding: 4px 16px 10px; text-align: center; }
+h1 { margin: 0 0 34px; font-size: 28px; line-height: 1.18; font-weight: 800; letter-spacing: -.4px; }
+.advice-form { display: flex; justify-content: center; margin-bottom: 18px; }
+input { width: 195px; height: 25px; box-sizing: border-box; border: 1px solid #787878; padding: 2px 5px; font-size: 14px; color: #333; }
+button { border: 0; font: inherit; cursor: pointer; transition: filter .15s ease, transform .15s ease; }
+button:hover:not(:disabled) { filter: brightness(.94); transform: translateY(-1px); }
+button:disabled { cursor: not-allowed; opacity: .65; }
+.add-button { height: 25px; box-sizing: border-box; padding: 0 7px; border: 1px solid #555; border-left: 0; background: #fff; font-size: 14px; color: #111; }
+.show-button { margin-bottom: 10px; padding: 10px 22px; border-radius: 11px; background: #0784f7; color: #fff; font-size: 15px; box-shadow: 0 2px 3px #6e8cb1; }
+.views { margin: 0 0 23px; font-size: 18px; font-weight: 700; }
+.selected-advice { margin: -1px 0 29px; font-size: 21px; font-weight: 800; }
+.remove-button { display: block; margin: 29px auto 0; padding: 9px 19px; border-radius: 8px; background: #ff6469; color: white; font-size: 16px; }
+.advice-card { padding: 10px 11px; border-radius: 9px; background: rgba(231, 242, 255, .72); box-shadow: 0 3px 7px rgba(58, 86, 120, .27); }
+.advice-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; }
+.advice-list li { padding: 5px 8px; border-radius: 6px; background: white; box-shadow: 0 1px 3px rgba(78, 103, 130, .22); font-size: 13px; font-weight: 600; }
+@media (max-width: 420px) { .advice-app { padding-top: 5px; } h1 { font-size: 21px; margin-bottom: 34px; } .selected-advice { font-size: 18px; } }
